@@ -1,4 +1,4 @@
-Steps
+## Steps
 
 Step 1. Download XMind from offical site. Make sure the domain name is www.xmind.net. Or download it directly through one of the following links.
 
